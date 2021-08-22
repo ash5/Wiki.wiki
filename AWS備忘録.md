@@ -11,6 +11,6 @@ tar -xvzf mysql-connector.tar.gz
 cp mysql-connector-java-8.0.26.jar /usr/share/tomcat/lib/
 ```
 
-#chromebookにeclipseインストール
+#　chromebookにeclipseインストール
 ターミナル
 https://www.linuxmadesimple.info/2021/03/how-to-install-eclipse-ide-on-chromebook.html
